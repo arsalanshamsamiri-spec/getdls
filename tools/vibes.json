@@ -1,0 +1,214 @@
+{
+ "name": "vibes",
+ "outdir": "/home/claude/work/out",
+ "words": {
+  "/home/claude/work/dl/trio/src.mp4": "/home/claude/work/dl/trio/a.json"
+ },
+ "fix": {
+  "lacey": "Lacy",
+  "clicks": "Clix",
+  "click": "Clix",
+  "renaldo": "Ronaldo"
+ },
+ "cap_y": 1150,
+ "segments": [
+  {
+   "src": "/home/claude/work/dl/trio/src.mp4",
+   "t0": 417.7,
+   "t1": 420.3,
+   "layout": "stack3",
+   "cams": [
+    [
+     4,
+     284,
+     482,
+     276
+    ],
+    [
+     1630,
+     259,
+     288,
+     236
+    ],
+    [
+     1630,
+     500,
+     288,
+     232
+    ]
+   ],
+   "game": [
+    505,
+    118,
+    1100,
+    876
+   ],
+   "cam_h": 620,
+   "small_h": 440
+  },
+  {
+   "src": "/home/claude/work/dl/trio/src.mp4",
+   "t0": 421.4,
+   "t1": 426.05,
+   "layout": "stack3",
+   "cams": [
+    [
+     4,
+     284,
+     482,
+     276
+    ],
+    [
+     1630,
+     259,
+     288,
+     236
+    ],
+    [
+     1630,
+     500,
+     288,
+     232
+    ]
+   ],
+   "game": [
+    505,
+    118,
+    1100,
+    876
+   ],
+   "cam_h": 620,
+   "small_h": 440
+  },
+  {
+   "src": "/home/claude/work/dl/trio/src.mp4",
+   "t0": 426.4,
+   "t1": 429.95,
+   "layout": "stack3",
+   "cams": [
+    [
+     4,
+     284,
+     482,
+     276
+    ],
+    [
+     1630,
+     259,
+     288,
+     236
+    ],
+    [
+     1630,
+     500,
+     288,
+     232
+    ]
+   ],
+   "game": [
+    505,
+    118,
+    1100,
+    876
+   ],
+   "cam_h": 620,
+   "small_h": 440
+  },
+  {
+   "src": "/home/claude/work/dl/trio/src.mp4",
+   "t0": 508.4,
+   "t1": 511.0,
+   "layout": "stack3",
+   "cams": [
+    [
+     4,
+     284,
+     482,
+     276
+    ],
+    [
+     1630,
+     259,
+     288,
+     236
+    ],
+    [
+     1630,
+     500,
+     288,
+     232
+    ]
+   ],
+   "game": [
+    505,
+    118,
+    1100,
+    876
+   ],
+   "cam_h": 620,
+   "small_h": 440
+  },
+  {
+   "src": "/home/claude/work/dl/trio/src.mp4",
+   "t0": 417.7,
+   "t1": 422.9,
+   "layout": "stack3",
+   "cams": [
+    [
+     4,
+     284,
+     482,
+     276
+    ],
+    [
+     1630,
+     259,
+     288,
+     236
+    ],
+    [
+     1630,
+     500,
+     288,
+     232
+    ]
+   ],
+   "game": [
+    505,
+    118,
+    1100,
+    876
+   ],
+   "cam_h": 620,
+   "small_h": 440,
+   "reverse": true,
+   "label": "REWIND"
+  }
+ ],
+ "hook": "0 KILLS vs 17 KILLS",
+ "hook_dur": 2.2,
+ "pops": [
+  {
+   "t": 0.9,
+   "dur": 2.2,
+   "text": "STABLE RONALDO: 0 KILLS",
+   "y": 1340
+  },
+  {
+   "t": 7.3,
+   "dur": 2.4,
+   "text": "HIS EXCUSE: \"THE VIBES\"",
+   "y": 1340
+  },
+  {
+   "t": 10.85,
+   "dur": 2.3,
+   "text": "SAME GAME: 15 KILLS",
+   "y": 1340
+  }
+ ],
+ "verdict": "KILLS WIN GAMES. VIBES DON'T.",
+ "question": "FRAGGER OR VIBE GUY: WHO DO YOU SQUAD WITH?",
+ "end_dur": 2.6,
+ "hook_y": 640
+}

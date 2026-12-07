@@ -1,0 +1,126 @@
+{
+ "name": "rent",
+ "outdir": "/home/claude/work/out",
+ "words": {
+  "/home/claude/work/dl/rent/src.mp4": "/home/claude/work/dl/rent/a.json"
+ },
+ "fix": {
+  "malware": "Malware"
+ },
+ "cap_y": 1250,
+ "segments": [
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1726.2,
+   "t1": 1731.7,
+   "layout": "full",
+   "crop": [
+    656,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1713.8,
+   "t1": 1716.1,
+   "vt0": 1714.3,
+   "layout": "full",
+   "crop": [
+    656,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1719.8,
+   "t1": 1721.75,
+   "layout": "full",
+   "crop": [
+    656,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1797.0,
+   "t1": 1800.7,
+   "layout": "stack",
+   "top": [
+    264,
+    70,
+    513,
+    456
+   ],
+   "bottom": [
+    584,
+    552,
+    513,
+    456
+   ],
+   "top_h": 960
+  },
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1892.5,
+   "t1": 1895.3,
+   "vt0": 1737.0,
+   "layout": "full",
+   "crop": [
+    656,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/rent/src.mp4",
+   "t0": 1898.75,
+   "t1": 1903.4,
+   "vt0": 1739.8,
+   "layout": "full",
+   "crop": [
+    656,
+    0,
+    608,
+    1080
+   ]
+  }
+ ],
+ "hook": "HE LOST THE RENT CHALLENGE...",
+ "hook_dur": 2.6,
+ "pops": [
+  {
+   "t": 5.6,
+   "dur": 2.2,
+   "text": "FINAL ROUND: HE LOST",
+   "y": 480
+  },
+  {
+   "t": 7.85,
+   "dur": 1.9,
+   "text": "HIS RENT: $570 A MONTH",
+   "y": 480
+  },
+  {
+   "t": 13.45,
+   "dur": 1.1,
+   "text": "HE DOESN'T KNOW YET",
+   "y": 480
+  },
+  {
+   "t": 14.6,
+   "dur": 2.4,
+   "text": "$10,000 FLAT",
+   "y": 560
+  }
+ ],
+ "verdict": "HE LOST THE GAME AND STILL WON CHRISTMAS.",
+ "question": "FAIR TO THE WINNER, OR THE RIGHT CALL?",
+ "end_dur": 2.6
+}

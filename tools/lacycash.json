@@ -1,0 +1,113 @@
+{
+ "name": "lacycash",
+ "outdir": "/home/claude/work/out",
+ "words": {
+  "/home/claude/work/dl/lacy/src.mp4": "/home/claude/work/dl/lacy/a.json"
+ },
+ "fix": {
+  "lacey": "Lacy",
+  "clicks": "Clix",
+  "galhorn": "Gellhorn"
+ },
+ "cap_y": 1250,
+ "segments": [
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 459.0,
+   "t1": 463.95,
+   "layout": "full",
+   "crop": [
+    620,
+    0,
+    810,
+    1440
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 467.0,
+   "t1": 469.0,
+   "layout": "full",
+   "crop": [
+    675,
+    0,
+    810,
+    1440
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 469.0,
+   "t1": 472.45,
+   "layout": "full",
+   "crop": [
+    1035,
+    0,
+    810,
+    1440
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 1266.2,
+   "t1": 1271.45,
+   "layout": "full",
+   "crop": [
+    1255,
+    0,
+    810,
+    1440
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 1273.85,
+   "t1": 1276.95,
+   "layout": "full",
+   "crop": [
+    1380,
+    180,
+    640,
+    1138
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 529.5,
+   "t1": 532.2,
+   "layout": "full",
+   "crop": [
+    1155,
+    0,
+    810,
+    1440
+   ]
+  }
+ ],
+ "hook": "LACY PAID $105,000 CASH FOR HIS 4TH CAR",
+ "hook_dur": 2.4,
+ "hook_y": 330,
+ "pops": [
+  {
+   "t": 2.5,
+   "dur": 2.4,
+   "text": "BMW X6M: PAID IN CASH",
+   "y": 420
+  },
+  {
+   "t": 5.0,
+   "dur": 2.9,
+   "text": "CAR #4 AFTER A LAMBO + CYBERTRUCK",
+   "y": 420
+  },
+  {
+   "t": 10.6,
+   "dur": 3.6,
+   "text": "HIS INCOME: $13-15M A YEAR",
+   "y": 420
+  }
+ ],
+ "verdict": "THE CAR COST HIM UNDER 1% OF ONE YEAR",
+ "question": "PAY CASH OR LEASE: WHICH WOULD YOU DO?",
+ "end_dur": 2.7
+}

@@ -1,0 +1,6 @@
+# RADAR LOG (recreated 2026-12-07; the earlier log was lost with the old container)
+2026-12-07 REVIEW: YouTube 72h: "Clix & Lacy Announced Drake's Fortnite Concert Before Fortnite Did" 5,990 views (NEWS FIRST wins) vs ~1.3-1.6k for Vegas/Captain X/Drake IRL. Do more news-first.
+2026-12-07 USED: Clix trio "Clix, Lacy & Stable Ronaldo play Fortnite 2!" (CGQ24LuYWCo) 4:30-5:06 Mjolnir 22-win talk; 6:57-7:10 + 8:28 Ron 0 kills / vibes. Clix "I Paid a Random Dad's Rent for a Year" (3-xdXmT6Nog) 28:33-31:43 rent finale.
+2026-12-07 SKIPPED: Lacy "Beat me in a 1v1 = Christmas gift" (already clipped by 12+ pages; VOD 7.4 h too long for download). TG GTA 6 bank robbery (7j_6RdqIMq0) downloaded, unused (candidate).
+2026-12-07 POSTED TT+IG (Metricool): 10:00 mjolnir (457904689), 14:00 vibes (457904751), 18:00 rent (457904804). IG audioConfiguration -> 403; TikTok autoAddMusic not allowed on video posts; IG TRIAL_REEL fails (follower requirement) -> REEL.
+2026-12-07 YOUTUBE NOT QUEUED: Zapier Buffer action needs Buffer reconnected in Zapier (auth); YouTube via Metricool was blocked. Pending YT in Metricool from Dec 6 run: 9:45 Clix pee, 13:45 roulette, 15:45 Marlon (DRAFT). Files: tmp-dec7 branch mjolnir_yt.mp4, rent_yt.mp4, vibes_yt.mp4.

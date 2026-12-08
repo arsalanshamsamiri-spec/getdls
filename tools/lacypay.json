@@ -1,0 +1,91 @@
+{
+ "name": "lacypay",
+ "outdir": "/home/claude/work/out",
+ "words": {
+  "/home/claude/work/dl/lacy/src.mp4": "/home/claude/work/dl/lacy/a.json"
+ },
+ "fix": {
+  "lacey": "Lacy",
+  "clicks": "Clix",
+  "galhorn": "Gellhorn"
+ },
+ "cap_y": 1250,
+ "segments": [
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 1537.1,
+   "t1": 1541.5,
+   "layout": "full",
+   "crop": [
+    1115,
+    0,
+    810,
+    1440
+   ],
+   "label": "TWITCH"
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 1560.45,
+   "t1": 1565.3,
+   "layout": "full",
+   "crop": [
+    1330,
+    200,
+    640,
+    1138
+   ],
+   "label": "YOUTUBE"
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 1317.3,
+   "t1": 1321.95,
+   "layout": "full",
+   "crop": [
+    1150,
+    0,
+    810,
+    1440
+   ]
+  },
+  {
+   "src": "/home/claude/work/dl/lacy/src.mp4",
+   "t0": 407.4,
+   "t1": 410.1,
+   "layout": "full",
+   "crop": [
+    595,
+    0,
+    810,
+    1440
+   ]
+  }
+ ],
+ "hook": "TWITCH OR YOUTUBE: WHICH PAYS LACY MORE?",
+ "hook_dur": 2.4,
+ "hook_y": 420,
+ "pops": [
+  {
+   "t": 2.4,
+   "dur": 2.0,
+   "text": "$50K OF IT = SUBS + DONATIONS",
+   "y": 560
+  },
+  {
+   "t": 4.6,
+   "dur": 4.6,
+   "text": "YOUTUBE: $100-150K A MONTH",
+   "y": 560
+  },
+  {
+   "t": 9.4,
+   "dur": 4.4,
+   "text": "HE INVESTS 25% EVERY MONTH",
+   "y": 560
+  }
+ ],
+ "verdict": "TWITCH WINS: UP TO $50K MORE A MONTH",
+ "question": "STREAMER OR YOUTUBER: WHICH WOULD YOU PICK?",
+ "end_dur": 2.7
+}

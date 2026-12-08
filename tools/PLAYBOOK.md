@@ -2,3 +2,4 @@
 Tools rebuilt: skill_tools/yt_feed.py (YouTube RSS), skill_tools/ytsearch.py (YouTube search, today filter), tx.py (faster-whisper base.en, word timestamps; pip install faster-whisper), v5/make_short.py (lite engine: full/stack/stack3 layouts, captions, hook, pops, flash+whoosh, bleep, rewind, verdict+question, CTA), sheet.sh (frame sheet).
 Backup of these tools: orphan branch tmp-dec7 /tools in arsalanshamsamiri-spec/getdls.
 Known: Metricool tiktokData.autoAddMusic is rejected for video posts; IG audio catalog 403; IG TRIAL_REEL refused (follower requirement).
+2026-12-08: Container was reset again; restore from newest tmp-decN branch /tools (yt_feed.py, ytsearch.py -> skill_tools; make_short.py -> work/v5; virality_check.py -> /home/claude). end_dur overlays the LAST segment, so always end the spec with a 2.6 s no-speech background segment. CTA box sits at y=1500: keep pops away from it. Zapier still has NO Buffer connection.

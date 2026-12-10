@@ -1,0 +1,17 @@
+{"name":"ronklarna","outdir":"/home/claude/work/out",
+ "segments":[
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":392.9,"t1":399.7,"layout":"full","crop":[1450,0,1215,2160]},
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":172.4,"t1":174.4,"layout":"full","crop":[1250,0,1215,2160]},
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":723.8,"t1":728.0,"layout":"full","crop":[1440,0,1215,2160]},
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":807.4,"t1":809.6,"layout":"full","crop":[1000,0,1215,2160]},
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":814.7,"t1":816.4,"layout":"full","crop":[1050,0,1215,2160]},
+  {"src":"/home/claude/work/src/ron_cars.mp4","t0":393.0,"t1":398.2,"layout":"full","crop":[1450,0,1215,2160],"reverse":true,"label":"REWIND"}
+ ],
+ "words":{"/home/claude/work/src/ron_cars.mp4":"/home/claude/work/src/ron_cars.json"},
+ "fix":{"chloranol":"Klarna","clarna":"Klarna"},
+ "hook":"HE TRIED TO BUY A SUPERCAR WITH KLARNA","hook_dur":2.6,
+ "pops":[{"t":2.8,"dur":2.4,"text":"PRICE TAG: $460,000"},
+         {"t":7.0,"dur":2.2,"text":"THE ONE HE WANTS: $4.8 MILLION"},
+         {"t":13.2,"dur":2.6,"text":"HIS OFFER: $10K A MONTH FOR LIFE"}],
+ "verdict":"KLARNA WON'T COVER $4.8M. NICE TRY","question":"GENIUS FINANCING OR BROKE BEHAVIOR?","end_dur":2.6
+}

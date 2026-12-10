@@ -1,0 +1,17 @@
+{"name":"gtaonline","outdir":"/home/claude/work/out",
+ "segments":[
+  {"src":"/home/claude/work/src/tg_bank.mp4","t0":788.8,"t1":792.4,"layout":"stack","top":[60,576,507,357],"bottom":[600,0,1340,1440],"top_h":760},
+  {"src":"/home/claude/work/src/tg_bank.mp4","t0":234.6,"t1":238.1,"layout":"stack","top":[60,576,507,357],"bottom":[600,0,1340,1440],"top_h":760},
+  {"src":"/home/claude/work/src/tg_bank.mp4","t0":349.8,"t1":352.4,"layout":"stack","top":[60,576,507,357],"bottom":[600,0,1340,1440],"top_h":760},
+  {"src":"/home/claude/work/src/tg_bank.mp4","t0":795.3,"t1":799.8,"layout":"stack","top":[60,576,507,357],"bottom":[600,0,1340,1440],"top_h":760},
+  {"src":"/home/claude/work/src/tg_bank.mp4","t0":210.0,"t1":212.6,"layout":"stack","top":[60,576,507,357],"bottom":[600,0,1340,1440],"top_h":760}
+ ],
+ "words":{"/home/claude/work/src/tg_bank.mp4":"/home/claude/work/src/tg_bank.json"},
+ "fix":{"one":"1","two":"2","six":"6","mark":"marked"},"hook_y":690,
+ "hook":"GTA 6 ONLINE NOT TILL 2027?","hook_dur":2.6,
+ "pops":[{"t":2.8,"dur":3.2,"text":"KOTAKU: ONLINE LIKELY SUMMER 2027+","y":880},
+         {"t":6.4,"dur":2.6,"text":"ROCKSTAR HASN'T RESPONDED","y":880},
+         {"t":9.6,"dur":4.2,"text":"SO FOR NOW: STORY MODE HEISTS","y":880}],
+ "verdict":"STORY MODE HEISTS ARE ENOUGH FOR NOW","question":"WAIT FOR ONLINE OR RUSH IT OUT?","end_dur":2.6,
+ "cap_y":1240
+}

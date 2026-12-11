@@ -8,3 +8,4 @@
 2026-12-08 NOT QUEUED tgdevil / lacypay / lacycash YouTube versions (no Zapier Buffer connection)
 2026-12-09 NOT QUEUED tgdevil / lacypay / lacycash (no Zapier Buffer connection; 24h cap full until 16:21 PT anyway)
 2026-12-10 NOT QUEUED gtaonline / clixwdib / ronklarna YouTube versions (no Zapier Buffer connection)
+2026-12-11 NOT QUEUED tgnerf / lacycore / tgwrist YouTube versions (no Zapier Buffer connection)

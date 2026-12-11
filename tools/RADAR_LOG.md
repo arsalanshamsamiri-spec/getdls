@@ -31,3 +31,4 @@
 2026-12-11 SKIPPED: Stable Ronaldo "The Unseen Side Of Kai Cenat" (qGpZFejpjBs) = Kai's own BTS footage. Peterbot clips only on 3rd-party channels. No clean two-sided WHO DID IT BETTER moment -> 2 PM slot used Lacy news instead.
 2026-12-11 POSTED TT+IG (Metricool, REEL, draft false, autoPublish): 10:00 tgnerf NEWS (464044179), 14:00 lacycore NEWS/Lacy (464044428), 18:00 tgwrist STORY (464044484). Check status after 10:00 (Metricool account-limit -> drafts pattern).
 2026-12-11 YOUTUBE NOT QUEUED: Zapier still has NO Buffer connection (BufferV2CLIAPI connections = []). Files on tmp-dec11: tgnerf_yt.mp4, lacycore_yt.mp4, tgwrist_yt.mp4.
+2026-12-11 10:12 CHECK: 10:00 tgnerf (464044179) FAILED on TikTok + IG: 'You have reached your Metricool account limit.' 14:00/18:00 still Pending (draft false) but will very likely fail the same way. Metricool can't publish until the plan limit is lifted.

@@ -1,0 +1,17 @@
+{"name": "clixhoodie", "outdir": "/home/claude/work/out",
+ "segments": [
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2594.0, "t1": 2599.3, "layout": "stack", "top": [1115,63,530,471], "bottom": [695,543,530,471], "top_h": 960},
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2564.95, "t1": 2566.6, "layout": "stack", "top": [140,63,530,471], "bottom": [1115,63,530,471], "top_h": 960, "label": "THE RULES"},
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2567.35, "t1": 2571.0, "layout": "stack", "top": [140,63,530,471], "bottom": [695,543,530,471], "top_h": 960},
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2644.55, "t1": 2646.75, "layout": "stack", "top": [140,63,530,471], "bottom": [1115,63,530,471], "top_h": 960},
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2655.0, "t1": 2657.75, "layout": "stack", "top": [140,63,530,471], "bottom": [695,543,530,471], "top_h": 960},
+  {"src": "/home/claude/work/src/clix_disney.mp4", "t0": 2669.9, "t1": 2672.5, "layout": "stack", "top": [140,63,530,471], "bottom": [1115,63,530,471], "top_h": 960}
+ ],
+ "words": {"/home/claude/work/src/clix_disney.mp4": "/home/claude/work/src/clix_disney.json"},
+ "hook": "$40,000 TRIP: IS A HOODIE A JACKET?", "hook_dur": 2.6, "hook_y": 300,
+ "pops": [{"t": 2.7, "dur": 2.6, "text": "LANDON VS MADS", "y": 860},
+          {"t": 5.3, "dur": 5.3, "text": "JACKET + 2 PAIRS OF SHOES + TOOTHPASTE", "y": 860},
+          {"t": 10.6, "dur": 2.2, "text": "LANDON FINISHED FIRST", "y": 860},
+          {"t": 12.8, "dur": 2.75, "text": "CLIX CALLED A REDO", "y": 860}],
+ "verdict": "A HOODIE IS NOT A JACKET", "question": "REDO OR LANDON WINS?",
+ "end_dur": 2.6, "cap_y": 1180, "cta_y": 1500}
